@@ -1,4 +1,7 @@
+Índice
+
 * [Calibración](Calibración)
+* [Conexión con Base de Datos](Conexión con Base de Datos)
 
 ## Conexión de lagarto con base de datos ( aDb.py )
 en lagarto/lagarto-swap/swapmanager.py:  llamada a lagarto/lagarto-swap/aDb.py en def registerValueChanged
