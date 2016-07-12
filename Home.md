@@ -25,6 +25,7 @@ curiosamente un sistema idóneo es el que nos proporciona la propia caja de tran
 Parece una aproximación adecuada un calibrado mediante una transformación lineal (y= Ax+B). Por lo tanto tenemos que obtener dos puntos para cada línea. Por ejemplo para la temperatura del sensor t23 sería a 19º disminuir 0,3º y a 28º aumentar 0,2.
 Aunque estos datos se pueden deducir con tablas de datos y funciones matemáticas parece que es mucho mas práctico deducirlos de la observación de los gráficos.
 
+4. estos dos pares de datos por línea se trasladan al fichero de configuración 
 
+5. resultado antes y despues de la calibración:
 ![calibracion calder](http://climatiza.me/img/animated.gif)
-![panStamp modules](http://www.panstamp.org/pictures/panstamp_2.0_landscape_s.jpg)
