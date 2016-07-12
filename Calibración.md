@@ -4,7 +4,8 @@ Aunque el error teórico del sensor Si7021-A20 es de 3% para la humedad y de 0,4
 
 #### proceso
 1. se sitúan los sensores en un medio homogéneo de temperatura y humedad. Aislado y permeable al vapor de agua.
-curiosamente un sistema idóneo es el que nos proporciona la propia caja de transporte de los panstamps: una pequeña caja de cartón dentro de otra grande con el aislante que viene junto con los módulos.
+
+Curiosamente un sistema idóneo es el que nos proporciona la propia caja de transporte de los panstamps: una pequeña caja de cartón dentro de otra grande con el aislante que viene junto con los módulos.
 
 ![calibracion calder](http://climatiza.me/img/caja_calibracion1.jpg)
 ![calibracion calder](http://climatiza.me/img/caja_calibracion2.jpg)
