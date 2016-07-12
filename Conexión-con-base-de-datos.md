@@ -16,7 +16,7 @@ el resto de columnas son generadas automáticamente por el script
 
 
 
-### paraHAcer
+### paraHacer
 * separar los datos de conexión (usuario y passw) en otro archivo para seguridad.
 * trabajar con def main() ¿?
 * fichero ejemplo de creación de tabla en DB.
