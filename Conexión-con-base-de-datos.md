@@ -1,6 +1,6 @@
 ## Conexión de lagarto con base de datos ( aDb.py )
 en lagarto/lagarto-swap/swapmanager.py:  llamada a lagarto/lagarto-swap/aDb.py en def registerValueChanged
-
+(esto es una solución provisional, lo que se pretende es crear un nuevo cliente de swap mediante pyswap desde el que se realice la llamada a aDb.py)
 
 ### creación de la tabla
 orden sql (ejemplo para mysql):
