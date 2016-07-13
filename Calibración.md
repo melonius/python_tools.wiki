@@ -24,4 +24,5 @@ Aunque estos datos se pueden deducir con tablas de datos y funciones matemática
 4. estos dos pares de datos por línea se trasladan al fichero de configuración 
 
 5. resultado antes y después de la calibración:
-![calibracion calder](http://climatiza.me/img/animated.gif)
+![calibracion calder](http://climatiza.me/img/calibracion-calder.gif)
+![calibracion senia](http://climatiza.me/img/calibracion-senia.gif)
