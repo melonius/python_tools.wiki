@@ -19,5 +19,6 @@ el resto de columnas son generadas automáticamente por el script
 ### paraHacer
 * separar los datos de conexión (usuario y passw) en otro archivo para seguridad. (En aDB.py y en actuaVenti.py)
 * trabajar con def main() ¿?
+* crear nuevo cliente de swap (como lo son swapdmt-cmd o lagarto)
 
 
