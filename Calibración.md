@@ -1,6 +1,6 @@
 en realidad se debería llamar armonización :) . 
 
-Aunque el error teórico del sensor Si7021-A20 es de 3% para la humedad y de 0,4ºC para la temperatura, al ponerlos a prueba se detectan diferencias entre ellos superiores al 10% de humedad y a 1ºC de temperatura.
+Aunque el error teórico del sensor [Si7021-A20](https://www.silabs.com/Support%20Documents/TechnicalDocs/Si7021-A20.pdf) es de 3% para la humedad y de 0,4ºC para la temperatura, al ponerlos a prueba se detectan diferencias entre ellos superiores al 10% de humedad y a 1ºC de temperatura.
 
 El valor de los datos originales no se altera. Se calibra en dos puntos que realizan la misma operación:
 
