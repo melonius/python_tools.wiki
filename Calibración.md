@@ -4,9 +4,9 @@ Aunque el error teórico del sensor Si7021-A20 es de 3% para la humedad y de 0,4
 
 El valor de los datos originales no se altera. Se calibra en dos puntos que realizan la misma operación:
 
- -antes de mostrar la monitorización en pantalla (php)
+ - antes de mostrar la monitorización en pantalla (php)
 
- -antes de evaluar los datos para tomar decisiones. (python)
+ - antes de evaluar los datos para tomar decisiones. (python)
 
 Esto permite calibrar y recalibrar en cualquier momento incluso de forma retroactiva.
 
