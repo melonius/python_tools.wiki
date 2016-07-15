@@ -10,7 +10,7 @@ Además existen sensores adicionales en la entrada del aire y en la salida.
 
 ### proceso
 
-0. el proceso se lanza cuando alguno de los sensores implicados cambia su valor. (de momento se lanza des de lagarto sawpmanager registerValueChanged) (Debería lanzarse desde un nuevo cliente swap).
+0. el proceso se lanza cuando alguno de los sensores implicados cambia su valor. (de momento se lanza desde lagarto sawpmanager registerValueChanged) (Debería lanzarse desde un nuevo cliente swap).
 
 1. lee los últimos datos de los sensores de la base de datos y la diferencia de tiempo con la hora actual (para prevenir fallos en alguno de los sensores)
 
