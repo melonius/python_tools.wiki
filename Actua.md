@@ -29,4 +29,5 @@ Además existen sensores adicionales en la entrada del aire y en la salida.
 
 ## paraHacer
 - No he conseguido enviar la orden al actuador desde python. Actualmente envía un comando http.
-Daniel  >> recomienda ir a pyswap buscar network y dentro de aqui hay funciones get-mote get-device o get-endpoint o algo parecido. y aqui algo como setValues.
+
+Daniel  recomienda ir a pyswap buscar network y dentro de aqui hay funciones get-mote get-device o get-endpoint o algo parecido. y aqui algo como setValues.
